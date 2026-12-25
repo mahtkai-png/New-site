@@ -2,4 +2,9 @@
 
 .section{
     background-color: aliceblue;
+    margin: 800 auto;
+}
+
+#main{
+    text-align: center;
 }
