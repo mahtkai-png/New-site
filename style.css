@@ -20,8 +20,10 @@
 
 #main ol{
     border: 1px solid #333;
+    padding-left: 1.5em;
 }
 #main li{
+     list-style-position: inside;
 }
 
 .img{
