@@ -2,9 +2,27 @@
 
 .section{
     background-color: aliceblue;
-    margin: 800 auto;
+    display: flex;
+    flex-direction: column;
 }
 
 #main{
     text-align: center;
+    margin-bottom: 50px;
+    background-color: #c2c2c2;
 }
+
+#main ul{
+    border: 1px solid #333;
+}
+
+.img{
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+
+header h1{
+    margin-left: 400px;
+}
+
