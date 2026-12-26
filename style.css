@@ -24,10 +24,12 @@
 #main li{
     list-style: none;
     background-color: blue;
+    padding: auto 0px;
 }
 
 .img{
-
+    height: 400px;
+    width: 400px;
 }
 
 header p{
