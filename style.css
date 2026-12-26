@@ -13,17 +13,22 @@
     text-align: center;
     margin-bottom: 50px;
     background-color: #c2c2c2;
+    padding: 0px;
+
 }
 
 #main ul{
     border: 1px solid #333;
+}
+#main li{
+    list-style: none;
 }
 
 .img{
 
 }
 
-header h1{
-    margin-left: 100px;
+header p{
+    margin-left: 90px;
 }
 
