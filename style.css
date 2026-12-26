@@ -13,14 +13,15 @@
     text-align: center;
     margin-bottom: 100px;
     background-color: #c2c2c2;
-    max-width: 600px;
+    max-width: 700px;
     margin: 0 auto;
-    padding: 100px;
+    padding: 50px;
 }
 
 #main ol{
     border: 1px solid #333;
     padding-left: 1.5em;
+    line-height: 10px;
 }
 #main li{
      list-style-position: inside;
