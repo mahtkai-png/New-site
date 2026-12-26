@@ -28,11 +28,16 @@
 }
 
 .img{
-    height: 400px;
-    width: 400px;
+    height: 80px;
+    width: 80px;
+    display: ;
 }
 
 header p{
     margin-left: 90px;
 }
 
+.all{
+    max-width: 1000px;
+    margin: 0 auto;
+}
